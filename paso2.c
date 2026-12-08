@@ -1,3 +1,4 @@
+//Paso 2: alarma con alarm() y SIGALRM
 #include <stdio.h>
 #include <unistd.h>
  
