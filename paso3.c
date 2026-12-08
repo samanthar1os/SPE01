@@ -1,3 +1,5 @@
+//Paso 3: captura de la señal con un manejador
+
 #include <stdio.h>
 #include <signal.h>
 #include <unistd.h>
