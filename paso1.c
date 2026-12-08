@@ -1,3 +1,4 @@
+//SPE01 - Paso 1: proceso dormido con pause()
 #include <stdio.h>
 
 #include <unistd.h>
